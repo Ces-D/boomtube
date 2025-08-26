@@ -1,0 +1,12 @@
+[package]
+name = "boomtube"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap.workspace = true
+strum.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+
+boomtube_aws_s3.workspace = true

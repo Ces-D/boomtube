@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = ["aws_s3", "boomtube", "config"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+anyhow = "1.0.98"
+aws-config = { version = "1.1.7", features = ["behavior-version-latest"] }
+aws-sdk-s3 = "1.101.0"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0.219", features = ["derive"] }
+clap = { version = "4.5.43", features = ["cargo"] }
+env_logger = "0.11.8"
+log = "0.4.27"
+strum = { version = "0.27.2", features = ["derive"] }
+
+## Project Crates
+boomtube_aws_s3 = { path = "aws_s3" }
+boomtube_config = { path = "config" }
